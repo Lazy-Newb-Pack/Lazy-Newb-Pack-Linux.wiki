@@ -1,3 +1,3 @@
 ## gentoopatch.bash
 
-[gentoopatch.sh](https://github.com/Lazy-Newb-Pack/Lazy-Newb-Pack-Linux/blob/master/pack/LNP/utilities/gentoopatch/gentoopatch.sh) from [@amfournda](https://github.com/amfournda/) fixes naming issues with the package. It is recommended you run it once before first run.
+Some issues are fixed on startup by [distro_fixes.sh](https://github.com/Lazy-Newb-Pack/Lazy-Newb-Pack-Linux/blob/master/pack/df_linux/distro_fixes.sh) when running the ``df`` or ``dfhack`` scripts (or when starting DF from the launcher). Please report other issues in the [issue tracker](https://github.com/Lazy-Newb-Pack/Lazy-Newb-Pack-Linux/issues).
