@@ -1,17 +1,12 @@
 Welcome to the Lazy-Newb-Pack-Linux wiki!
 =======
 
-
 ## General Issues
+* [[Common Errors]]
 
-[Common Errors](https://github.com/Lazy-Newb-Pack/Lazy-Newb-Pack-Linux/wiki/Common-Errors)
-
-## Distro Specific Issues
-
-[Debian](https://github.com/Lazy-Newb-Pack/Lazy-Newb-Pack-Linux/wiki/Debian-Issues)
-
-[Gentoo](https://github.com/Lazy-Newb-Pack/Lazy-Newb-Pack-Linux/wiki/Gentoo-Issues)
+### Distro Specific Issues
+* [[Debian|Debian Issues]]
+* [[Gentoo|Gentoo issues]]
 
 ## Testing with Docker
-
-[Testing different distros using Docker containers](https://github.com/Lazy-Newb-Pack/Lazy-Newb-Pack-Linux/wiki/Testing-different-distros-using-Docker-containers)
+* [[Testing different distros using Docker containers]]
