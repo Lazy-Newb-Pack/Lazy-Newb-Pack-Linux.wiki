@@ -42,8 +42,11 @@ or if the above doesn't work, try:
 _-- Working on Arch Linux, 3rd July 2016 - russ0r_
 
 On Arch there are also a couple of broken symlinks in the LNP DF libs folder:
+
 `libopenal.so -> /usr/lib/i386-linux-gnu/libopenal.so.1`
+
 `libsndfile.so -> /usr/lib/i386-linux-gnu/libsndfile.so.1`
+
 They didn't cause any problems for me, but you can symlink these to /usr/lib/* using the same method above if you're still having issues (e.g. no audio, as they look related to sound)
 
 
