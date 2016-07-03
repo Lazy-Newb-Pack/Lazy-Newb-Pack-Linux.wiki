@@ -7,7 +7,7 @@
 Check which version of java you have, update to at least openjdk-6-jre, and retry the application. 
 
 
-### **Could not find PNG file: Ironhand 16x16.png ** or **libstdc++.so.6: version `CXXABI_1.3.8' not found**
+### "Could not find PNG file: Ironhand 16x16.png" or "libstdc++.so.6: version `CXXABI_1.3.8' not found"
 
 #### Solution 1:
 1. Install vanilla Dwarf Fortress, check that it starts up.
