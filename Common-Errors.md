@@ -1,6 +1,11 @@
 ### "Could not find PNG file: Ironhand 16x16.png" or "libstdc++.so.6: version `CXXABI_1.3.8' not found"
 
-#### Solution 1 (tested on Arch):
+#### Solution 1
+Download the latest [distro_fixes.sh](https://raw.githubusercontent.com/Lazy-Newb-Pack/Lazy-Newb-Pack-Linux/master/pack/df_linux/distro_fixes.sh) and replace the copy in your DF folder with it.
+
+If libstdc++ errors persist, try deleting or renaming `libs/libstdc++.dylib`.
+
+#### Solution 2 (tested on Arch):
 - Install vanilla Dwarf Fortress, check that it starts up.
 - Open a terminal and create a symlink to the vanilla DF copy of libgraphics.so in the LNP libs directory - first remove the LNP version: 
 
@@ -41,7 +46,7 @@ On Arch there are also a couple of broken symlinks in the LNP DF libs folder:
 They didn't cause any problems for me, but you can symlink these to /usr/lib/* using the same method above if you're still having issues (e.g. no audio, as they look related to sound)
 
 
-#### Solution 2: 
+#### Solution 3: 
 1. Install vanilla dwarf fortress, verify that it works.
 2. Find the file called "libgraphics.so" in the normal dwarf fortress install location.
 3. Copy that file into "lnp install folder/df_linux/libs" and overwrite the existing file.
