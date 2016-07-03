@@ -12,18 +12,31 @@ Check which version of java you have, update to at least openjdk-6-jre, and retr
 #### Solution 1:
 - Install vanilla Dwarf Fortress, check that it starts up.
 - Open a terminal and create a symlink to the vanilla DF copy of libgraphics.so in the LNP libs directory - first remove the LNP version: 
+
 `$ rm /path/to/lnp/df_linux/libs/libgraphics.so`
+
 - Then create the symlink:
+
 `$ ln -s /opt/dwarffortress/libs/libgraphics.so /path/to/lnp/df_linux/libs/libgraphics.so`
-~or if the above doesn't work, try:~
+
+or if the above doesn't work, try:
+
 `$ ln -s ~/.dwarffortress/libs/libgraphics.so /path/to/lnp/df_linux/libs/libgraphics.so`
+
 - Try to restart LNP DF, if you get an error about libstdc++.so.6 then you'll need to create a symlink to that too. Find where libstdc++.so.6 is on your system:
+
 - `$ whereis libstdc++.so.6`
+
 `libstdc.so: ... /usr/lib/libstdc++.so.6`
+
 - First remove the LNP version:
+
 - `$ rm /path/to/lnp/df_linux/libs/libstdc++.so.6`
+
 - Then create the symlink to the path that `which` gave you:
+
 - `$ ln -s /usr/lib/libstdc++.so.6 /path/to/lnp/df_linux/libs/libstdc++.so.6`
+
 - Start DF!
 
 _-- Working on Arch Linux, 3rd July 2016 - russ0r_
