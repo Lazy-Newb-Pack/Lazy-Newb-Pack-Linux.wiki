@@ -33,7 +33,7 @@ or if the above doesn't work, try:
 
 `$ rm /path/to/lnp/df_linux/libs/libstdc++.so.6`
 
-- Then create the symlink to the path that `which` gave you:
+- Then create the symlink to the path that `whereis` gave you:
 
 `$ ln -s /usr/lib/libstdc++.so.6 /path/to/lnp/df_linux/libs/libstdc++.so.6`
 
