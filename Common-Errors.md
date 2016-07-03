@@ -25,17 +25,17 @@ or if the above doesn't work, try:
 
 - Try to restart LNP DF, if you get an error about libstdc++.so.6 then you'll need to create a symlink to that too. Find where libstdc++.so.6 is on your system:
 
-- `$ whereis libstdc++.so.6`
+`$ whereis libstdc++.so.6`
 
 `libstdc.so: ... /usr/lib/libstdc++.so.6`
 
 - First remove the LNP version:
 
-- `$ rm /path/to/lnp/df_linux/libs/libstdc++.so.6`
+`$ rm /path/to/lnp/df_linux/libs/libstdc++.so.6`
 
 - Then create the symlink to the path that `which` gave you:
 
-- `$ ln -s /usr/lib/libstdc++.so.6 /path/to/lnp/df_linux/libs/libstdc++.so.6`
+`$ ln -s /usr/lib/libstdc++.so.6 /path/to/lnp/df_linux/libs/libstdc++.so.6`
 
 - Start DF!
 
