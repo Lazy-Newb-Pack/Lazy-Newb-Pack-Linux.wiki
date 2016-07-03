@@ -1,12 +1,3 @@
-### Dwarf Therapist does not start or crashes
-> Everytime I try to run Dwarf Therapist i get this error Message:
-> DwarfTherapist: 1: DwarfTherapist: Syntax error: ")" unexpected
-> Does anyone know how to fix this?
-
-#### Solution: 
-Check which version of java you have, update to at least openjdk-6-jre, and retry the application. 
-
-
 ### "Could not find PNG file: Ironhand 16x16.png" or "libstdc++.so.6: version `CXXABI_1.3.8' not found"
 
 #### Solution 1 (tested on Arch):
