@@ -9,7 +9,7 @@ Check which version of java you have, update to at least openjdk-6-jre, and retr
 
 ### "Could not find PNG file: Ironhand 16x16.png" or "libstdc++.so.6: version `CXXABI_1.3.8' not found"
 
-#### Solution 1:
+#### Solution 1 (tested on Arch):
 - Install vanilla Dwarf Fortress, check that it starts up.
 - Open a terminal and create a symlink to the vanilla DF copy of libgraphics.so in the LNP libs directory - first remove the LNP version: 
 
