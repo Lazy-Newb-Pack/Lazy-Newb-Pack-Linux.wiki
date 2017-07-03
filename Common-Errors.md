@@ -1,3 +1,21 @@
+### "Play Dwarf Fortress" button does nothing when attempting to launch DF with DFHack enabled
+stderr.txt in the root of the pack should show the following errors:
+```
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/home/michael/Desktop/df/python_lnp/build/lnp/out00-PYZ.pyz/Tkinter", line 1532, in __call__
+  File "/home/michael/Desktop/df/python_lnp/build/lnp/out00-PYZ.pyz/core.launcher", line 52, in run_df
+  File "/home/michael/Desktop/df/python_lnp/build/lnp/out00-PYZ.pyz/core.launcher", line 93, in run_program
+  File "/home/michael/Desktop/df/python_lnp/build/lnp/out00-PYZ.pyz/core.terminal", line 38, in get_terminal_command
+TypeError: coercing to Unicode: need string or buffer, list found
+```
+#### Solution
+Make sure you have correctly configured your terminal for launching DF.  
+- Go to File -> Configure Terminal
+- Double-check the drop down menu to ensure you have specified a terminal installed on your  system
+- Double-check the text field below the drop down menu to ensure that if a custom command is specified, that "custom command" is also specified in the drop down menu.
+- If a custom command is specified, click on the Test custom terminal button to ensure PyLNP is able to launch DF/DFHack properly.
+---
 ### "Could not find PNG file: Ironhand 16x16.png" or "libstdc++.so.6: version `CXXABI_1.3.8' not found"
 
 #### Solution 1
@@ -53,7 +71,7 @@ They didn't cause any problems for me, but you can symlink these to /usr/lib/* u
 4. Try "sudo ./startlnp" again and click start. If dwarf fortress does not open, or you get some error, delete the file named something like "libstdc++.so" in "lnp install folder/df_linux/libs".
 -- [DwarfMonad ](http://dffd.wimbli.com/file.php?id=8936&page=1#c_779)
 
-
+---
 ### Gtk-Message: Failed to load module "canberra-gtk-module"
 
 #### Solution: 
