@@ -9,7 +9,7 @@ Traceback (most recent call last):
   File "/home/michael/Desktop/df/python_lnp/build/lnp/out00-PYZ.pyz/core.terminal", line 38, in get_terminal_command
 TypeError: coercing to Unicode: need string or buffer, list found
 ```
-#### Solution
+#### Solution:
 Make sure you have correctly configured your terminal for launching DF.  
 - Go to File -> Configure Terminal
 - Double-check the drop down menu to ensure you have specified a terminal installed on your  system
@@ -18,7 +18,7 @@ Make sure you have correctly configured your terminal for launching DF.
 ---
 ### "Could not find PNG file: Ironhand 16x16.png" or "libstdc++.so.6: version `CXXABI_1.3.8' not found"
 
-#### Solution 1
+#### Solution 1:
 Download the latest [distro_fixes.sh](https://raw.githubusercontent.com/Lazy-Newb-Pack/Lazy-Newb-Pack-Linux/master/pack/df_linux/distro_fixes.sh) and replace the copy in your DF folder with it.
 
 If libstdc++ errors persist, try deleting or renaming `libs/libstdc++.dylib`.
